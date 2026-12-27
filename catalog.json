@@ -1,6 +1,26 @@
 {
   "schemaVersion": 1,
   "libraryId": "unbound-uploads",
-  "updatedAt": "2026-12-23T14:34:06.541Z",
-  "resources": []
+  "updatedAt": "2026-12-28T00:00:00.000Z",
+  "resources": [
+    {
+      "id": "wujie-v491-creator-opening",
+      "type": "character",
+      "name": "无界 · 开放世界引擎 v4.9.1 创世开场落地版",
+      "description": "在 v4.9 创世作者版基础上落实完整开场白，并在首条消息中实际触发创世面板；保留原有作者模式、角色接管、创世参数面板和其他机制。",
+      "version": "4.9.1",
+      "baseVersion": "4.9",
+      "path": "character-cards/无界-开放世界引擎-v4.9.1-创世开场落地版.json",
+      "format": "json",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "tags": [
+        "无界",
+        "开放世界",
+        "创世作者",
+        "创世面板",
+        "互动小说"
+      ],
+      "preview": "首条消息包含创世者身份说明、作者/读者互动约定、设定输入说明，并显示创世面板。"
+    }
+  ]
 }
