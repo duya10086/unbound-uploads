@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "libraryId": "unbound-uploads",
-  "updatedAt": "2026-12-28T00:00:00.000Z",
+  "updatedAt": "2026-12-28T04:18:12.540Z",
   "resources": [
     {
       "id": "wujie-v491-creator-opening",
@@ -21,6 +21,25 @@
         "互动小说"
       ],
       "preview": "首条消息包含创世者身份说明、作者/读者互动约定、设定输入说明，并显示创世面板。"
+    },
+    {
+      "id": "wujie-v492-panel-interaction",
+      "type": "character",
+      "name": "无界 · 开放世界引擎 v4.9.2 创世面板交互修复（诊断版）",
+      "description": "基于 v4.9.1 的创世面板诊断版，增加运行状态与脚本异常提示；注意：尚未完成 TauriTavern 实机验证，不应视为已彻底修复交互。",
+      "version": "4.9.2",
+      "baseVersion": "4.9.1",
+      "path": "character-cards/无界-开放世界引擎-v4.9.2-创世面板交互修复.json",
+      "format": "json",
+      "updatedAt": "2026-12-28T04:18:12.540Z",
+      "tags": [
+        "无界",
+        "开放世界",
+        "创世面板",
+        "交互诊断",
+        "测试版"
+      ],
+      "preview": "用于判断角色卡内嵌面板脚本是否执行，尚需在 TauriTavern 实机验证。"
     }
   ]
 }
